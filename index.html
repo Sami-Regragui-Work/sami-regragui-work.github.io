@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sami Regragui · Full-Stack Developer · Java / Angular</title>
-  <meta name="description" content="Sami Regragui is a full-stack developer focused on Java, Angular and backend systems, also building with Laravel, Vue.js and Python. See featured projects.">
+  <meta name="description" content="Sami Regragui, full-stack developer specializing in Java/Angular: secure, tested REST APIs with Spring Boot, plus Laravel/Vue.js and Python. Based in Salé, mobile across Morocco.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -82,14 +82,14 @@
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); min-height: 64px; flex-wrap: wrap; padding: var(--s1) 0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); min-height: 64px; flex-wrap: wrap; padding: var(--s1) var(--s3); }
     .brand { font-weight: 800; color: var(--text); letter-spacing: -0.01em; }
     .brand span { color: var(--accent); }
     .nav-links { display: flex; gap: var(--s3); font-size: var(--fs-small); overflow-x: auto; }
     .nav-links a { color: var(--muted); white-space: nowrap; }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
     .lang { display: flex; gap: 6px; }
-    .lang button {
+    .lang button { min-height: 32px;
       background: transparent; color: var(--muted);
       border: 1px solid var(--border); border-radius: 999px;
       padding: 4px 11px; font: inherit; font-size: var(--fs-small); cursor: pointer;
@@ -230,6 +230,8 @@
       section { padding: var(--s6) 0; }
       .hero { padding: var(--s5) 0 var(--s5); }
       .nav-links { order: 3; width: 100%; padding-bottom: 4px; }
+    .cta .btn { flex: 1 1 auto; justify-content: center; }
+    .status { border-radius: var(--radius-sm); }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -243,7 +245,7 @@
   <link rel="alternate" hreflang="x-default" href="https://sami-regragui-work.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sami Regragui · Full-Stack Developer · Java / Angular">
-  <meta property="og:description" content="Full-stack developer focused on Java, Angular and backend systems. Featured projects and experience.">
+  <meta property="og:description" content="Full-stack developer specializing in Java/Angular — secure, tested backend APIs. Featured projects and experience.">
   <meta property="og:url" content="https://sami-regragui-work.github.io/">
   <meta name="twitter:card" content="summary">
   <script type="application/ld+json">
@@ -289,17 +291,17 @@
 
   <section class="hero" id="top">
     <div class="container">
-      <p class="eyebrow" data-i18n="eyebrow">Full-stack developer</p>
+      <p class="eyebrow" data-i18n="eyebrow">Full-stack developer · Java / Angular specialization</p>
       <h1>Sami Regragui</h1>
-      <p class="value" data-i18n="value">I build backend systems that handle real business rules, and the interfaces that make them usable.</p>
-      <p class="role" data-i18n="role">Java / Angular · Laravel / Vue.js · Python · backend-leaning</p>
+      <p class="value" data-i18n="value">I design secure, tested REST APIs and backend systems that hold up under real business rules — concurrency, permissions, payments — with interfaces that make them usable.</p>
+      <p class="role" data-i18n="role">Spring Boot · Spring Security · JPA/Hibernate · Angular — also Laravel / Vue.js, Python · Salé, Morocco</p>
       <div class="cta">
         <a class="btn primary" href="#projects" data-i18n="cta_primary">View featured projects</a>
         <a class="btn" href="#contact" data-i18n="cta_secondary">Get in touch</a>
         <a class="btn" href="cv/Sami_Regragui_CV-en.pdf" target="_blank" rel="noopener" data-i18n="cv_en">CV (English)</a>
         <a class="btn" href="cv/Sami_Regragui_CV-fr.pdf" target="_blank" rel="noopener" data-i18n="cv_fr">CV (Français)</a>
       </div>
-      <span class="status" data-i18n="status">Open to full-stack Java / Angular and Laravel roles</span>
+      <span class="status" data-i18n="status">Available now for CDI/CDD · pré-embauche from 5 April · mobile across Morocco</span>
     </div>
   </section>
 
@@ -307,8 +309,8 @@
     <div class="container">
       <h2 data-i18n="about_title">About</h2>
       <div class="about-grid">
-        <p data-i18n="about_p1">I hold a <strong>Bachelor in Computer Science, Networks and Multimedia (IRM)</strong> and I'm a full-stack developer. My deepest hands-on experience is with Laravel and Vue.js, and I'm now specializing in Java and Angular, leaning toward backend work.</p>
-        <p data-i18n="about_p2">I also have strong native Python experience, especially for data processing on images and audio. Above all, I love coding: business logic and problem solving are what keep me going.</p>
+        <p data-i18n="about_p1">Full-stack developer specializing in <strong>Java / Angular</strong>, backend-leaning: REST API design, application security (JWT, OAuth, BCrypt) and automated testing are where I do my best work. I hold a Bachelor in Computer Science, Networks and Multimedia (IRM), with my deepest hands-on experience in Laravel and Vue.js.</p>
+        <p data-i18n="about_p2">I also bring strong Python for image and audio data processing, and a Rust security scanner built during an R&D internship at DXC Technology. Business logic and problem solving are what keep me going — I volunteer supporting first-year students at YouCode.</p>
       </div>
     </div>
   </section>
@@ -316,12 +318,54 @@
   <section id="projects">
     <div class="container">
       <div class="section-head">
-        <h2><span data-i18n="projects_title">Projects</span> <span class="counter" id="project-count">45</span></h2>
+        <h2><span data-i18n="projects_title">Projects</span> <span class="counter" id="project-count">22</span></h2>
         <button class="btn" type="button" id="toggle-all" aria-expanded="false" aria-controls="all-panel" data-i18n="btn_all_projects">See all projects</button>
       </div>
-      <p class="sub" data-i18n="projects_intro">Selected work, from full-stack applications to APIs and security tooling. Each card shows the problem it solves and the stack behind it.</p>
+      <p class="sub" data-i18n="projects_intro">Java/Spring work first — APIs built for concurrency, security and tests — then Laravel flagships and security tooling. Each card shows the problem it solves.</p>
 
       <div class="grid" id="project-grid">
+        <article class="card">
+          <div class="media" style="background:linear-gradient(135deg, #581c87 0%, #3b0764 55%, #0f0a1f 100%)">
+            <img src="screenshots/event-ticketing.png" alt="Event Ticketing REST API" loading="lazy" onerror="this.remove()">
+            <span></span>
+          </div>
+          <div class="card-body">
+            
+            <h3>Event Ticketing REST API</h3>
+            <p class="problem"><b>Problem</b>Concurrent buyers can oversell the last seat, and abandoned carts hold seats forever.</p>
+            <p class="muted" style="font-size:var(--fs-small)">Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.</p>
+            <div class="tags" aria-label="Stack"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">PostgreSQL</span><span class="tag">Testcontainers</span></div>
+            <div class="links"><a href="https://github.com/Sami-Regragui-Work/EventPro-API" target="_blank" rel="noopener">Source code →</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media" style="background:linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #020617 100%)">
+            <img src="screenshots/user-management.png" alt="User Management REST API" loading="lazy" onerror="this.remove()">
+            <span></span>
+          </div>
+          <div class="card-body">
+            
+            <h3>User Management REST API</h3>
+            <p class="problem"><b>Problem</b>Admin and user roles kept separate, with passwords never returned by the API.</p>
+            <p class="muted" style="font-size:var(--fs-small)">Native Spring MVC REST API for user management, with admin CRUD endpoints and user endpoints for profile and password changes. Bean Validation, global exception handling and BCrypt hashing, packaged without Spring Boot.</p>
+            <div class="tags" aria-label="Stack"><span class="tag">Spring MVC</span><span class="tag">Spring Data JPA</span><span class="tag">H2</span><span class="tag">BCrypt</span><span class="tag">JUnit 5</span><span class="tag">MockMvc</span></div>
+            <div class="links"><a href="https://github.com/Sami-Regragui-Work/User-Management-API" target="_blank" rel="noopener">Source code →</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media" style="background:linear-gradient(135deg, #0e7490 0%, #164e63 55%, #082f49 100%)">
+            <img src="screenshots/clinic-management.png" alt="Clinic Management System" loading="lazy" onerror="this.remove()">
+            <span></span>
+          </div>
+          <div class="card-body">
+            
+            <h3>Clinic Management System</h3>
+            <p class="problem"><b>Problem</b>Appointment booking that respects availability, breaks, leave and lead-time rules.</p>
+            <p class="muted" style="font-size:var(--fs-small)">Clinic management system covering patients, doctors, departments, specialties, availabilities, appointments and medical notes. Auto-generated 30-minute time slots with buffers, lunch breaks, leave exclusions and lead-time rules, built with Servlets, JSP/JSTL and JPA/Hibernate.</p>
+            <div class="tags" aria-label="Stack"><span class="tag">Java EE</span><span class="tag">Servlets</span><span class="tag">JSP / JSTL</span><span class="tag">JPA / Hibernate</span><span class="tag">PostgreSQL</span><span class="tag">JUnit 5</span></div>
+            <div class="links"><a href="https://github.com/Sami-Regragui-Work/ClinicManagerJEE" target="_blank" rel="noopener">Source code →</a></div>
+          </div>
+        </article>
         <article class="card">
           <div class="media" style="background:linear-gradient(135deg, #0f766e 0%, #134e4a 55%, #0b1f2a 100%)">
             <img src="screenshots/converge-thread.png" alt="ConvergeThread" loading="lazy" onerror="this.remove()">
@@ -345,9 +389,23 @@
             
             <h3>Auth API</h3>
             <p class="problem"><b>Problem</b>Every app reinvents login. This service ships JWT, OAuth and token refresh once, fully documented.</p>
-            <p class="muted" style="font-size:var(--fs-small)">REST authentication service with JWT sessions, Google OAuth sign-in, token refresh and user CRUD, documented with interactive Swagger/OpenAPI so every endpoint can be tested from the browser.</p>
+            <p class="muted" style="font-size:var(--fs-small)">REST authentication service with JWT sessions, OAuth sign-in, token refresh and user CRUD, documented with interactive Swagger/OpenAPI so every endpoint can be tested from the browser.</p>
             <div class="tags" aria-label="Stack"><span class="tag">Laravel 12</span><span class="tag">JWT</span><span class="tag">Socialite</span><span class="tag">Swagger / OpenAPI</span><span class="tag">Vue.js</span></div>
             <div class="links"><a href="https://github.com/Sami-Regragui-Work/sagc_api" target="_blank" rel="noopener">Source code →</a><a href="https://github.com/Sami-Regragui-Work/sagc_vue" target="_blank" rel="noopener">Frontend →</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media" style="background:linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%)">
+            <img src="screenshots/dxcan.png" alt="dxcan" loading="lazy" onerror="this.remove()">
+            <span></span>
+          </div>
+          <div class="card-body">
+            
+            <h3>dxcan</h3>
+            <p class="problem"><b>Problem</b>Security checks spread across separate tools. One fast Rust CLI runs them as independent subcommands.</p>
+            <p class="muted" style="font-size:var(--fs-small)">Rust CLI security scanner covering port and OS scanning, CVE matching and TLS/misconfiguration checks, with CSV and Markdown reporting. Benchmarked against nmap, nuclei and OpenVAS, with a documented benchmarking methodology.</p>
+            <div class="tags" aria-label="Stack"><span class="tag">Rust</span><span class="tag">CLI</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Security</span></div>
+            <div class="links"><a href="https://github.com/Sami-Regragui-Work/public-full-dxcan" target="_blank" rel="noopener">Source code →</a></div>
           </div>
         </article>
         <article class="card">
@@ -364,66 +422,31 @@
             <div class="links"><a href="https://github.com/Sami-Regragui-Work/WorkSpace-Staff-Manager" target="_blank" rel="noopener">Source code →</a><a href="https://sami-regragui-work.github.io/WorkSpace-Staff-Manager/" target="_blank" rel="noopener">Live demo →</a></div>
           </div>
         </article>
-        <article class="card">
-          <div class="media" style="background:linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%)">
-            <img src="screenshots/dxcan.png" alt="dxcan" loading="lazy" onerror="this.remove()">
-            <span></span>
-          </div>
-          <div class="card-body">
-            
-            <h3>dxcan</h3>
-            <p class="problem"><b>Problem</b>Security checks spread across separate tools. One fast Rust CLI runs them as independent subcommands.</p>
-            <p class="muted" style="font-size:var(--fs-small)">Rust CLI security scanner covering port and OS scanning, CVE matching and TLS/misconfiguration checks, with CSV and Markdown reporting. Benchmarked against nmap, nuclei and OpenVAS, reaching up to 280x faster CVE analysis.</p>
-            <div class="tags" aria-label="Stack"><span class="tag">Rust</span><span class="tag">CLI</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Security</span></div>
-            <div class="links"><a href="https://github.com/Sami-Regragui-Work/public-full-dxcan" target="_blank" rel="noopener">Source code →</a></div>
-          </div>
-        </article>
-        <article class="card">
-          <div class="media" style="background:linear-gradient(135deg, #581c87 0%, #3b0764 55%, #0f0a1f 100%)">
-            <img src="screenshots/event-ticketing.png" alt="Event Ticketing REST API" loading="lazy" onerror="this.remove()">
-            <span></span>
-          </div>
-          <div class="card-body">
-            
-            <h3>Event Ticketing REST API</h3>
-            <p class="problem"><b>Problem</b>Concurrent buyers can oversell the last seat, and abandoned carts hold seats forever.</p>
-            <p class="muted" style="font-size:var(--fs-small)">Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.</p>
-            <div class="tags" aria-label="Stack"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">PostgreSQL</span><span class="tag">Testcontainers</span></div>
-            <div class="links"><a href="https://github.com/Sami-Regragui-Work/EventPro-API" target="_blank" rel="noopener">Source code →</a></div>
-          </div>
-        </article>
-        <article class="card">
-          <div class="media" style="background:linear-gradient(135deg, #0e7490 0%, #164e63 55%, #082f49 100%)">
-            <img src="screenshots/clinic-management.png" alt="Clinic Management System" loading="lazy" onerror="this.remove()">
-            <span></span>
-          </div>
-          <div class="card-body">
-            
-            <h3>Clinic Management System</h3>
-            <p class="problem"><b>Problem</b>Appointment booking that respects availability, breaks, leave and lead-time rules.</p>
-            <p class="muted" style="font-size:var(--fs-small)">Clinic management system covering patients, doctors, departments, specialties, availabilities, appointments and medical notes. Auto-generated 30-minute time slots with buffers, lunch breaks, leave exclusions and lead-time rules, built with Servlets, JSP/JSTL and JPA/Hibernate.</p>
-            <div class="tags" aria-label="Stack"><span class="tag">Java EE</span><span class="tag">Servlets</span><span class="tag">JSP / JSTL</span><span class="tag">JPA / Hibernate</span><span class="tag">PostgreSQL</span><span class="tag">JUnit 5</span></div>
-            <div class="links"><a href="https://github.com/Sami-Regragui-Work/ClinicManagerJEE" target="_blank" rel="noopener">Source code →</a></div>
-          </div>
-        </article>
-        <article class="card">
-          <div class="media" style="background:linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #020617 100%)">
-            <img src="screenshots/user-management.png" alt="User Management REST API" loading="lazy" onerror="this.remove()">
-            <span></span>
-          </div>
-          <div class="card-body">
-            
-            <h3>User Management REST API</h3>
-            <p class="problem"><b>Problem</b>Admin and user roles kept separate, with passwords never returned by the API.</p>
-            <p class="muted" style="font-size:var(--fs-small)">Native Spring MVC REST API for user management, with admin CRUD endpoints and user endpoints for profile and password changes. Bean Validation, global exception handling and BCrypt hashing, packaged without Spring Boot.</p>
-            <div class="tags" aria-label="Stack"><span class="tag">Spring MVC</span><span class="tag">Spring Data JPA</span><span class="tag">H2</span><span class="tag">BCrypt</span><span class="tag">JUnit 5</span><span class="tag">MockMvc</span></div>
-            <div class="links"><a href="https://github.com/Sami-Regragui-Work/User-Management-API" target="_blank" rel="noopener">Source code →</a></div>
-          </div>
-        </article></div>
+      </div>
 
       <div class="all-panel" id="all-panel" hidden>
         <h3 data-i18n="all_title">All projects</h3>
         <ul class="all-list" id="all-list">
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/EventPro-API" target="_blank" rel="noopener">EventPro-API</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/User-Management-API" target="_blank" rel="noopener">User-Management-API</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/ClinicManagerJEE" target="_blank" rel="noopener">ClinicManagerJEE</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/hotel-booking-management" target="_blank" rel="noopener">hotel-booking-management</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/hbmc-postgres" target="_blank" rel="noopener">hbmc-postgres</a>
+        <span class="muted">Project</span>
+      </li>
       <li>
         <a href="https://github.com/Sami-Regragui-Work/ConvergeThread" target="_blank" rel="noopener">ConvergeThread</a>
         <span class="muted">Project</span>
@@ -433,31 +456,7 @@
         <span class="muted">Project</span>
       </li>
       <li>
-        <a href="https://github.com/Sami-Regragui-Work/WorkSpace-Staff-Manager" target="_blank" rel="noopener">WorkSpace-Staff-Manager</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/public-full-dxcan" target="_blank" rel="noopener">public-full-dxcan</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/EventPro-API" target="_blank" rel="noopener">EventPro-API</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/ClinicManagerJEE" target="_blank" rel="noopener">ClinicManagerJEE</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/User-Management-API" target="_blank" rel="noopener">User-Management-API</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/TifawinSouk-E-Commerce" target="_blank" rel="noopener">TifawinSouk-E-Commerce</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/TifawinSouk-v2" target="_blank" rel="noopener">TifawinSouk-v2</a>
+        <a href="https://github.com/Sami-Regragui-Work/sagc_vue" target="_blank" rel="noopener">sagc_vue</a>
         <span class="muted">Project</span>
       </li>
       <li>
@@ -465,7 +464,15 @@
         <span class="muted">Project</span>
       </li>
       <li>
-        <a href="https://github.com/Sami-Regragui-Work/hotel-booking-management" target="_blank" rel="noopener">hotel-booking-management</a>
+        <a href="https://github.com/Sami-Regragui-Work/TifawinSouk-v2" target="_blank" rel="noopener">TifawinSouk-v2</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/TifawinSouk-E-Commerce" target="_blank" rel="noopener">TifawinSouk-E-Commerce</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/public-full-dxcan" target="_blank" rel="noopener">public-full-dxcan</a>
         <span class="muted">Project</span>
       </li>
       <li>
@@ -485,15 +492,7 @@
         <span class="muted">Project</span>
       </li>
       <li>
-        <a href="https://github.com/Sami-Regragui-Work/Nexus-E-Sports-Designed" target="_blank" rel="noopener">Nexus-E-Sports-Designed</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/sagc_vue" target="_blank" rel="noopener">sagc_vue</a>
-        <span class="muted">Project</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/cv-html-pdf" target="_blank" rel="noopener">cv-html-pdf</a>
+        <a href="https://github.com/Sami-Regragui-Work/WorkSpace-Staff-Manager" target="_blank" rel="noopener">WorkSpace-Staff-Manager</a>
         <span class="muted">Project</span>
       </li>
       <li>
@@ -501,7 +500,11 @@
         <span class="muted">Project</span>
       </li>
       <li>
-        <a href="https://github.com/Sami-Regragui-Work/hbmc-postgres" target="_blank" rel="noopener">hbmc-postgres</a>
+        <a href="https://github.com/Sami-Regragui-Work/cv-html-pdf" target="_blank" rel="noopener">cv-html-pdf</a>
+        <span class="muted">Project</span>
+      </li>
+      <li>
+        <a href="https://github.com/Sami-Regragui-Work/Nexus-E-Sports-Designed" target="_blank" rel="noopener">Nexus-E-Sports-Designed</a>
         <span class="muted">Project</span>
       </li>
       <li>
@@ -512,98 +515,7 @@
         <a href="https://github.com/Sami-Regragui-Work/Reinforcement" target="_blank" rel="noopener">Reinforcement</a>
         <span class="muted">Project</span>
       </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Unity-Care-Clinic-V2" target="_blank" rel="noopener">Unity-Care-Clinic-V2</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Unity-Care-Clinic-V1" target="_blank" rel="noopener">Unity-Care-Clinic-V1</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/SAS-2-2025" target="_blank" rel="noopener">SAS-2-2025</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Mini_projet" target="_blank" rel="noopener">Mini_projet</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/NexusEsport-brief" target="_blank" rel="noopener">NexusEsport-brief</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/mis-en-php-crud" target="_blank" rel="noopener">mis-en-php-crud</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/book-workshop-laravel" target="_blank" rel="noopener">book-workshop-laravel</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Mise-en-situation1" target="_blank" rel="noopener">Mise-en-situation1</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/mis-en-s-2" target="_blank" rel="noopener">mis-en-s-2</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Job-listing-1st" target="_blank" rel="noopener">Job-listing-1st</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/job-listing-preparation" target="_blank" rel="noopener">job-listing-preparation</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Object-Manipulation" target="_blank" rel="noopener">Object-Manipulation</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Autofill-CSS-Styling-Control" target="_blank" rel="noopener">Autofill-CSS-Styling-Control</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/js-dom" target="_blank" rel="noopener">js-dom</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/JavaScript-Documentation-By-Adnane" target="_blank" rel="noopener">JavaScript-Documentation-By-Adnane</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/Frontend-revise" target="_blank" rel="noopener">Frontend-revise</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/ts-livecoding" target="_blank" rel="noopener">ts-livecoding</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/TS-veille" target="_blank" rel="noopener">TS-veille</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/SAS2-Challenges-Array" target="_blank" rel="noopener">SAS2-Challenges-Array</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/spring-mvc-demo" target="_blank" rel="noopener">spring-mvc-demo</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/dxcan" target="_blank" rel="noopener">dxcan</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/test-irm" target="_blank" rel="noopener">test-irm</a>
-        <span class="muted">Practice</span>
-      </li>
-      <li>
-        <a href="https://github.com/Sami-Regragui-Work/test" target="_blank" rel="noopener">test</a>
-        <span class="muted">Practice</span>
-      </li></ul>
+    </ul>
       </div>
     </div>
   </section>
@@ -611,52 +523,46 @@
   <section id="skills">
     <div class="container">
       <h2 data-i18n="skills_title">Skills</h2>
-      <p class="sub" data-i18n="skills_intro">Grouped by how I use them day to day.</p>
+      <p class="sub" data-i18n="skills_intro">Java/Spring first — the stack I specialize in — then testing, architecture and the rest.</p>
       <div class="skills-grid">
-
-        <div class="skill-card">
-          <h3 data-i18n="sk_languages">Languages</h3>
-          <div class="chips">
-            <span>Java SE</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>Rust</span><span>C</span><span>SQL</span><span>Bash</span>
-          </div>
-        </div>
 
         <div class="skill-card">
           <h3 data-i18n="sk_backend">Backend</h3>
           <div class="chips">
-            <span>Spring</span><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate / JPA</span>
+            <span>Spring Boot</span><span>Spring Security</span><span>Spring MVC</span><span>Spring Data JPA</span><span>REST APIs</span><span>Hibernate / JPA</span>
             <span>Jakarta EE</span><span>JSP / JSTL</span><span>JDBC</span><span>Laravel</span><span>Blade</span><span>PDO</span><span>WebSocket</span>
           </div>
         </div>
-
+        <div class="skill-card">
+          <h3 data-i18n="sk_testing">Testing</h3>
+          <div class="chips">
+            <span>JUnit 5</span><span>Mockito</span><span>MockMvc</span><span>Testcontainers</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk_concepts">Concepts</h3>
+          <div class="chips">
+            <span>MVC</span><span>OOP</span><span>SOLID</span><span>UML</span><span>ERD</span><span>REST APIs</span><span>JWT / OAuth</span>
+          </div>
+        </div>
         <div class="skill-card">
           <h3 data-i18n="sk_frontend">Frontend</h3>
           <div class="chips">
             <span>Angular</span><span>Vue.js</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>jQuery</span><span>AJAX</span>
           </div>
         </div>
-
+        <div class="skill-card">
+          <h3 data-i18n="sk_languages">Languages</h3>
+          <div class="chips">
+            <span>Java SE</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>Rust</span><span>C</span><span>SQL</span><span>Bash</span>
+          </div>
+        </div>
         <div class="skill-card">
           <h3 data-i18n="sk_data">Databases</h3>
           <div class="chips">
             <span>MySQL</span><span>PostgreSQL</span><span>H2</span>
           </div>
         </div>
-
-        <div class="skill-card">
-          <h3 data-i18n="sk_python_data">Python &amp; data</h3>
-          <div class="chips">
-            <span data-i18n="py_1">Image processing</span><span data-i18n="py_2">Audio processing</span><span>NumPy</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <h3 data-i18n="sk_security">Networking &amp; security</h3>
-          <div class="chips">
-            <span>Nmap</span><span>OpenVAS</span><span>nuclei</span><span>TLS</span><span>SDN OpenDaylight</span><span>Mininet</span>
-          </div>
-        </div>
-
         <div class="skill-card">
           <h3 data-i18n="sk_tools">Tools</h3>
           <div class="chips">
@@ -664,28 +570,24 @@
             <span>IntelliJ IDEA</span><span>VS Code</span><span>phpMyAdmin</span><span>Figma</span><span>Jira</span><span>StarUML</span>
           </div>
         </div>
-
         <div class="skill-card">
-          <h3 data-i18n="sk_testing">Testing</h3>
+          <h3 data-i18n="sk_python_data">Python &amp; data</h3>
           <div class="chips">
-            <span>JUnit 5</span><span>Mockito</span><span>MockMvc</span><span>Testcontainers</span>
+            <span data-i18n="py_1">Image processing</span><span data-i18n="py_2">Audio processing</span><span>NumPy</span>
           </div>
         </div>
-
         <div class="skill-card">
-          <h3 data-i18n="sk_concepts">Concepts</h3>
+          <h3 data-i18n="sk_security">Networking &amp; security</h3>
           <div class="chips">
-            <span>MVC</span><span>OOP</span><span>SOLID</span><span>UML</span><span>ERD</span><span>REST APIs</span><span>JWT / OAuth</span>
+            <span>Nmap</span><span>OpenVAS</span><span>nuclei</span><span>TLS</span><span>SDN OpenDaylight</span><span>Mininet</span>
           </div>
         </div>
-
         <div class="skill-card">
           <h3 data-i18n="sk_languages_spoken">Spoken languages</h3>
           <div class="chips">
             <span data-i18n="lang_ar">Arabic (native)</span><span data-i18n="lang_en">English (B2)</span><span data-i18n="lang_fr">French (B1)</span>
           </div>
         </div>
-
       </div>
       <p class="certs" data-i18n="certs">Certified: Cisco CCNA (2023).</p>
     </div>
@@ -740,7 +642,7 @@
     <div class="container">
       <div class="contact-box">
         <h2 data-i18n="contact_title">Let's talk</h2>
-        <p data-i18n="contact_text">I'm looking for full-stack Java / Angular and Laravel roles. If you have a backend problem worth solving, send me a message.</p>
+        <p data-i18n="contact_text">Available now for CDI/CDD, pré-embauche from 5 April, mobile across Morocco. If you have a backend problem worth solving, send me a message.</p>
         <div class="cta">
           <a class="btn primary" href="mailto:sami.regragui.work@protonmail.com">sami.regragui.work@protonmail.com</a>
           <a class="btn" href="https://www.linkedin.com/in/samiregragui" target="_blank" rel="noopener">LinkedIn</a>
@@ -771,22 +673,22 @@
     en: {
       cv_en: "CV (English)", cv_fr: "CV (Français)",
       nav_about: "About", nav_projects: "Projects", nav_skills: "Skills", nav_experience: "Experience", nav_contact: "Contact",
-      eyebrow: "Full-stack developer",
-      value: "I build backend systems that handle real business rules, and the interfaces that make them usable.",
-      role: "Java / Angular · Laravel / Vue.js · Python · backend-leaning",
+      eyebrow: "Full-stack developer · Java / Angular specialization",
+      value: "I design secure, tested REST APIs and backend systems that hold up under real business rules — concurrency, permissions, payments — with interfaces that make them usable.",
+      role: "Spring Boot · Spring Security · JPA/Hibernate · Angular — also Laravel / Vue.js, Python · Salé, Morocco",
       cta_primary: "View featured projects",
       cta_secondary: "Get in touch",
-      status: "Open to full-stack Java / Angular and Laravel roles",
+      status: "Available now for CDI/CDD · pré-embauche from 5 April · mobile across Morocco",
       about_title: "About",
-      about_p1: "I hold a <strong>Bachelor in Computer Science, Networks and Multimedia (IRM)</strong> and I'm a full-stack developer. My deepest hands-on experience is with Laravel and Vue.js, and I'm now specializing in Java and Angular, leaning toward backend work.",
-      about_p2: "I also have strong native Python experience, especially for data processing on images and audio. Above all, I love coding: business logic and problem solving are what keep me going.",
+      about_p1: "Full-stack developer specializing in <strong>Java / Angular</strong>, backend-leaning: REST API design, application security (JWT, OAuth, BCrypt) and automated testing are where I do my best work. I hold a Bachelor in Computer Science, Networks and Multimedia (IRM), with my deepest hands-on experience in Laravel and Vue.js.",
+      about_p2: "I also bring strong Python for image and audio data processing, and a Rust security scanner built during an R&D internship at DXC Technology. Business logic and problem solving are what keep me going — I volunteer supporting first-year students at YouCode.",
       projects_title: "Projects",
-      projects_intro: "Selected work, from full-stack applications to APIs and security tooling. Each card shows the problem it solves and the stack behind it.",
+      projects_intro: "Java/Spring work first — APIs built for concurrency, security and tests — then Laravel flagships and security tooling. Each card shows the problem it solves.",
       btn_all_projects: "See all projects",
       btn_hide_projects: "Hide list",
       all_title: "All projects",
       skills_title: "Skills",
-      skills_intro: "Grouped by how I use them day to day.",
+      skills_intro: "Java/Spring first — the stack I specialize in — then testing, architecture and the rest.",
       sk_languages: "Languages",
       sk_backend: "Backend",
       sk_frontend: "Frontend",
@@ -803,7 +705,7 @@
       exp_title: "Experience",
       edu_title: "Education",
       contact_title: "Let's talk",
-      contact_text: "I'm looking for full-stack Java / Angular and Laravel roles. If you have a backend problem worth solving, send me a message.",
+      contact_text: "Available now for CDI/CDD, pré-embauche from 5 April, mobile across Morocco. If you have a backend problem worth solving, send me a message.",
       footer: "© " + YEAR_TEXT + " Sami Regragui",
       problem_label: "Problem",
       tech_label: "Stack",
@@ -818,22 +720,22 @@
     fr: {
       cv_en: "CV (Anglais)", cv_fr: "CV (Français)",
       nav_about: "À propos", nav_projects: "Projets", nav_skills: "Compétences", nav_experience: "Expérience", nav_contact: "Contact",
-      eyebrow: "Développeur full-stack",
-      value: "Je construis des systèmes backend qui gèrent de vraies règles métier, et les interfaces qui les rendent utilisables.",
-      role: "Java / Angular · Laravel / Vue.js · Python · orienté backend",
+      eyebrow: "Développeur full-stack · spécialisation Java / Angular",
+      value: "Je conçois des APIs REST sécurisées et testées, et des systèmes backend qui tiennent face aux vraies règles métier — concurrence, permissions, paiements — avec des interfaces qui les rendent utilisables.",
+      role: "Spring Boot · Spring Security · JPA/Hibernate · Angular — aussi Laravel / Vue.js, Python · Salé, Maroc",
       cta_primary: "Voir les projets phares",
       cta_secondary: "Me contacter",
-      status: "Ouvert aux postes Full-Stack Java / Angular et Laravel",
+      status: "Disponible immédiatement en CDI/CDD · pré-embauche dès le 5 avril · mobile dans tout le Maroc",
       about_title: "À propos",
-      about_p1: "Titulaire d'une <strong>licence en Informatique, Réseaux et Multimédia (IRM)</strong>, je suis développeur full-stack. Mon expérience la plus solide est sur Laravel et Vue.js, et je me spécialise maintenant en Java et Angular, en m'orientant vers le backend.",
-      about_p2: "J'ai aussi une solide expérience en Python natif, notamment pour le traitement de données d'images et d'audio. Par-dessus tout, j'aime coder : la logique métier et la résolution de problèmes sont ce qui me motive.",
+      about_p1: "Développeur full-stack spécialisé en <strong>Java / Angular</strong>, orienté backend : conception d'APIs REST, sécurité applicative (JWT, OAuth, BCrypt) et tests automatisés sont mon terrain de prédilection. Titulaire d'une licence en Informatique, Réseaux et Multimédia (IRM), avec mon expérience la plus solide sur Laravel et Vue.js.",
+      about_p2: "J'apporte aussi un Python solide pour le traitement d'images et d'audio, et un scanner de sécurité en Rust construit lors d'un stage R&D chez DXC Technology. La logique métier et la résolution de problèmes me motivent — j'accompagne bénévolement les étudiants de première année à YouCode.",
       projects_title: "Projets",
-      projects_intro: "Une sélection de mes réalisations, des applications full-stack aux APIs et outils de sécurité. Chaque carte montre le problème résolu et la stack utilisée.",
+      projects_intro: "Le Java/Spring d'abord — des APIs pensées pour la concurrence, la sécurité et les tests — puis mes projets Laravel phares et l'outillage sécurité. Chaque carte montre le problème résolu.",
       btn_all_projects: "Voir tous les projets",
       btn_hide_projects: "Masquer la liste",
       all_title: "Tous les projets",
       skills_title: "Compétences",
-      skills_intro: "Regroupées selon mon usage au quotidien.",
+      skills_intro: "Java/Spring d'abord — ma spécialisation — puis tests, architecture et le reste.",
       sk_languages: "Langages",
       sk_backend: "Backend",
       sk_frontend: "Frontend",
@@ -850,7 +752,7 @@
       exp_title: "Expérience",
       edu_title: "Formation",
       contact_title: "Parlons-en",
-      contact_text: "Je recherche des postes Full-Stack Java / Angular et Laravel. Si vous avez un problème backend à résoudre, écrivez-moi.",
+      contact_text: "Disponible immédiatement en CDI/CDD, en pré-embauche dès le 5 avril, mobile dans tout le Maroc. Un problème backend à résoudre ? Écrivez-moi.",
       footer: "© " + YEAR_TEXT + " Sami Regragui",
       problem_label: "Problème",
       tech_label: "Stack",
@@ -865,22 +767,22 @@
     ar: {
       cv_en: "السيرة الذاتية (English)", cv_fr: "السيرة الذاتية (Français)",
       nav_about: "نبذة", nav_projects: "المشاريع", nav_skills: "المهارات", nav_experience: "الخبرة", nav_contact: "تواصل",
-      eyebrow: "مطور متكامل",
-      value: "أبني أنظمة خلفية تتعامل مع قواعد الأعمال الحقيقية، والواجهات التي تجعلها سهلة الاستخدام.",
-      role: "Java / Angular · Laravel / Vue.js · Python · يميل إلى الخلفية",
+      eyebrow: "مطور متكامل · تخصص Java / Angular",
+      value: "أصمم واجهات REST آمنة ومختبرة وأنظمة خلفية تصمد أمام قواعد الأعمال الحقيقية — التزامن والصلاحيات والمدفوعات — مع واجهات تجعلها سهلة الاستخدام.",
+      role: "Spring Boot · Spring Security · JPA/Hibernate · Angular — وأيضا Laravel / Vue.js وPython · سلا، المغرب",
       cta_primary: "شاهد المشاريع المختارة",
       cta_secondary: "تواصل معي",
-      status: "منفتح على فرص Full-Stack Java / Angular و Laravel",
+      status: "متاح فورا لعقود CDI/CDD · تدريب ما قبل التوظيف من 5 أبريل · متنقل في كل المغرب",
       about_title: "نبذة عني",
-      about_p1: "حاصل على <strong>إجازة في علوم الحاسوب والشبكات والوسائط المتعددة (IRM)</strong>، ومطور متكامل. أكبر خبرة عملية لدي في Laravel و Vue.js، وأتخصص الآن في Java و Angular مع ميل نحو تطوير الخلفية.",
-      about_p2: "ولدي كذلك خبرة قوية في Python، خاصة في معالجة بيانات الصور والصوت. وقبل كل شيء أحب البرمجة: منطق الأعمال وحل المشكلات هو ما يدفعني.",
+      about_p1: "مطور متكامل متخصص في <strong>Java / Angular</strong> مع ميل نحو الخلفية: تصميم واجهات REST وأمن التطبيقات (JWT وOAuth وBCrypt) والاختبارات الآلية هي أفضل ما أجيده. حاصل على إجازة في علوم الحاسوب والشبكات والوسائط المتعددة (IRM)، وأكبر خبرة عملية لدي في Laravel وVue.js.",
+      about_p2: "ولدي كذلك خبرة قوية في Python لمعالجة الصور والصوت، وماسح أمني بـ Rust بنيته خلال تدريب بحث وتطوير في DXC Technology. منطق الأعمال وحل المشكلات هو ما يدفعني — وأرافق تطوعيا طلبة السنة الأولى في YouCode.",
       projects_title: "المشاريع",
-      projects_intro: "مجموعة مختارة من أعمالي، من التطبيقات المتكاملة إلى الواجهات البرمجية وأدوات الأمن. كل بطاقة تُظهر المشكلة التي تحلها والتقنيات المستخدمة.",
+      projects_intro: "أعمال Java/Spring أولا — واجهات مصممة للتزامن والأمن والاختبار — ثم مشاريع Laravel الرئيسية وأدوات الأمن. كل بطاقة تُظهر المشكلة التي تحلها.",
       btn_all_projects: "عرض كل المشاريع",
       btn_hide_projects: "إخفاء القائمة",
       all_title: "كل المشاريع",
       skills_title: "المهارات",
-      skills_intro: "مجمعة حسب استخدامي اليومي لها.",
+      skills_intro: "Java/Spring أولا — تخصصي — ثم الاختبار والهندسة والباقي.",
       sk_languages: "اللغات البرمجية",
       sk_backend: "الخلفية",
       sk_frontend: "الواجهة الأمامية",
@@ -897,7 +799,7 @@
       exp_title: "الخبرة",
       edu_title: "التكوين",
       contact_title: "لنتحدث",
-      contact_text: "أبحث عن فرص Full-Stack Java / Angular و Laravel. إذا كانت لديك مشكلة خلفية تستحق الحل، فراسلني.",
+      contact_text: "متاح فورا لعقود CDI/CDD، ولتدريب ما قبل التوظيف من 5 أبريل، ومتنقل في كل المغرب. لديك مشكلة خلفية تستحق الحل؟ راسلني.",
       footer: "© " + YEAR_TEXT + " Sami Regragui",
       problem_label: "المشكلة",
       tech_label: "التقنيات",
@@ -913,6 +815,60 @@
 
   /* ===== Featured projects (from CV and READMEs) ===== */
   const PROJECTS = [
+    {
+      name: "Event Ticketing REST API",
+      shot: "screenshots/event-ticketing.png",
+      grad: "linear-gradient(135deg, #581c87 0%, #3b0764 55%, #0f0a1f 100%)",
+      tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Testcontainers"],
+      repo: "https://github.com/Sami-Regragui-Work/EventPro-API",
+      frontend: null, live: null,
+      problem: {
+        en: "Concurrent buyers can oversell the last seat, and abandoned carts hold seats forever.",
+        fr: "Des acheteurs simultanés peuvent survendre la dernière place, et les paniers abandonnés bloquent les places indéfiniment.",
+        ar: "قد يشتري عدة أشخاص آخر مقعد في الوقت نفسه، والسلات المهجورة تحجز المقاعد إلى الأبد."
+      },
+      desc: {
+        en: "Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.",
+        fr: "API de billetterie avec réservation sous verrou pessimiste, codes promo et paiements idempotents. Les réservations non payées expirent via une tâche planifiée. Test Testcontainers sur la réservation concurrente de la dernière place.",
+        ar: "واجهة REST لبيع التذاكر مع حجز المقاعد بقفل تشاؤمي، وأكواد الخصم، ومدفوعات مُعرّفة بمفتاح لمنع التكرار. الحجوزات غير المدفوعة تنتهي تلقائيا عبر مهمة مجدولة."
+      }
+    },
+    {
+      name: "User Management REST API",
+      shot: "screenshots/user-management.png",
+      grad: "linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #020617 100%)",
+      tags: ["Spring MVC", "Spring Data JPA", "H2", "BCrypt", "JUnit 5", "MockMvc"],
+      repo: "https://github.com/Sami-Regragui-Work/User-Management-API",
+      frontend: null, live: null,
+      problem: {
+        en: "Admin and user roles kept separate, with passwords never returned by the API.",
+        fr: "Rôles admin et utilisateur bien séparés, avec des mots de passe jamais renvoyés par l'API.",
+        ar: "فصل واضح بين دور المشرف والمستخدم، مع عدم إرجاع كلمات المرور في الواجهة أبدا."
+      },
+      desc: {
+        en: "Native Spring MVC REST API for user management, with admin CRUD endpoints and user endpoints for profile and password changes. Bean Validation, global exception handling and BCrypt hashing, packaged without Spring Boot.",
+        fr: "API REST Spring MVC native pour la gestion des utilisateurs : CRUD admin et endpoints du profil courant. Bean Validation, gestion globale des exceptions et hachage BCrypt, sans Spring Boot.",
+        ar: "واجهة REST بـ Spring MVC لإدارة المستخدمين، مع نقاط CRUD للمشرف ونقاط للمستخدم لإدارة الملف والكلمة. Bean Validation ومعالجة الاستثناءات وتشفير BCrypt، دون Spring Boot."
+      }
+    },
+    {
+      name: "Clinic Management System",
+      shot: "screenshots/clinic-management.png",
+      grad: "linear-gradient(135deg, #0e7490 0%, #164e63 55%, #082f49 100%)",
+      tags: ["Java EE", "Servlets", "JSP / JSTL", "JPA / Hibernate", "PostgreSQL", "JUnit 5"],
+      repo: "https://github.com/Sami-Regragui-Work/ClinicManagerJEE",
+      frontend: null, live: null,
+      problem: {
+        en: "Appointment booking that respects availability, breaks, leave and lead-time rules.",
+        fr: "Prise de rendez-vous qui respecte les disponibilités, les pauses, les congés et les délais.",
+        ar: "حجز مواعيد يحترم التوفر والاستراحات والإجازات وقواعد المهلة."
+      },
+      desc: {
+        en: "Clinic management system covering patients, doctors, departments, specialties, availabilities, appointments and medical notes. Auto-generated 30-minute time slots with buffers, lunch breaks, leave exclusions and lead-time rules, built with Servlets, JSP/JSTL and JPA/Hibernate.",
+        fr: "Système de gestion de clinique : patients, médecins, départements, disponibilités, rendez-vous et notes médicales. Créneaux de 30 min générés automatiquement, avec tampons, pauses déjeuner, congés et délais, construit avec Servlets, JSP/JSTL et JPA/Hibernate.",
+        ar: "نظام لإدارة العيادة يغطي المرضى والأطباء والتوفر والمواعيد والملاحظات الطبية. فترات زمنية آلية مدتها 30 دقيقة مع هوامش واستراحات واستبعاد الإجازات، مبني بـ Servlets و JSP/JSTL و JPA/Hibernate."
+      }
+    },
     {
       name: "ConvergeThread",
       shot: "screenshots/converge-thread.png",
@@ -945,9 +901,27 @@
         ar: "كل تطبيق يعيد بناء تسجيل الدخول. تقدم هذه الخدمة JWT و OAuth وتجديد الرموز مرة واحدة، موثقة بالكامل."
       },
       desc: {
-        en: "REST authentication service with JWT sessions, Google OAuth sign-in, token refresh and user CRUD, documented with interactive Swagger/OpenAPI so every endpoint can be tested from the browser.",
-        fr: "Service d'authentification REST avec sessions JWT, connexion Google OAuth, rafraîchissement des tokens et CRUD utilisateurs. Documenté avec Swagger/OpenAPI interactif.",
-        ar: "خدمة مصادقة REST مع جلسات JWT وتسجيل الدخول عبر Google OAuth وتجديد الرموز. موثقة عبر Swagger/OpenAPI التفاعلي لاختبار كل نقطة نهاية من المتصفح."
+        en: "REST authentication service with JWT sessions, OAuth sign-in, token refresh and user CRUD, documented with interactive Swagger/OpenAPI so every endpoint can be tested from the browser.",
+        fr: "Service d'authentification REST avec sessions JWT, connexion OAuth, rafraîchissement des tokens et CRUD utilisateurs. Documenté avec Swagger/OpenAPI interactif.",
+        ar: "خدمة مصادقة REST مع جلسات JWT وتسجيل الدخول عبر OAuth وتجديد الرموز. موثقة عبر Swagger/OpenAPI التفاعلي لاختبار كل نقطة نهاية من المتصفح."
+      }
+    },
+    {
+      name: "dxcan",
+      shot: "screenshots/dxcan.png",
+      grad: "linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%)",
+      tags: ["Rust", "CLI", "Nmap", "OpenVAS", "Security"],
+      repo: "https://github.com/Sami-Regragui-Work/public-full-dxcan",
+      frontend: null, live: null,
+      problem: {
+        en: "Security checks spread across separate tools. One fast Rust CLI runs them as independent subcommands.",
+        fr: "Les contrôles de sécurité sont éparpillés entre plusieurs outils. Un seul CLI Rust les exécute en sous-commandes indépendantes.",
+        ar: "فحوصات الأمن موزعة على أدوات منفصلة. أداة سطر أوامر واحدة بـ Rust تنفذها كأوامر فرعية مستقلة."
+      },
+      desc: {
+        en: "Rust CLI security scanner covering port and OS scanning, CVE matching and TLS/misconfiguration checks, with CSV and Markdown reporting. Benchmarked against nmap, nuclei and OpenVAS, with a documented benchmarking methodology.",
+        fr: "Scanner de sécurité CLI en Rust : scan de ports et OS, correspondance CVE, contrôles TLS et mauvaise configuration, rapports CSV et Markdown, avec une méthodologie de benchmark documentée.",
+        ar: "ماسح أمني بسطر الأوامر بـ Rust: فحص المنافذ وأنظمة التشغيل ومطابقة CVE وفحوصات TLS، مع تقارير CSV و Markdown، مع منهجية مقارنة موثقة."
       }
     },
     {
@@ -968,103 +942,31 @@
         fr: "Outil interactif de plan d'étage avec six zones régies par des règles de rôle et de capacité. Affectation par glisser-déposer, zones vides signalées, données sauvegardées dans le navigateur.",
         ar: "أداة تفاعلية لمخطط الطوابق بست مناطق، تحكمها قواعد حسب الدور والسعة. تعيين بالسحب والإفلات، وإبراز المناطق الفارغة، وحفظ البيانات في المتصفح."
       }
-    },
-    {
-      name: "dxcan",
-      shot: "screenshots/dxcan.png",
-      grad: "linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%)",
-      tags: ["Rust", "CLI", "Nmap", "OpenVAS", "Security"],
-      repo: "https://github.com/Sami-Regragui-Work/public-full-dxcan",
-      frontend: null, live: null,
-      problem: {
-        en: "Security checks spread across separate tools. One fast Rust CLI runs them as independent subcommands.",
-        fr: "Les contrôles de sécurité sont éparpillés entre plusieurs outils. Un seul CLI Rust les exécute en sous-commandes indépendantes.",
-        ar: "فحوصات الأمن موزعة على أدوات منفصلة. أداة سطر أوامر واحدة بـ Rust تنفذها كأوامر فرعية مستقلة."
-      },
-      desc: {
-        en: "Rust CLI security scanner covering port and OS scanning, CVE matching and TLS/misconfiguration checks, with CSV and Markdown reporting. Benchmarked against nmap, nuclei and OpenVAS, reaching up to 280x faster CVE analysis.",
-        fr: "Scanner de sécurité CLI en Rust : scan de ports et OS, correspondance CVE, contrôles TLS et mauvaise configuration, rapports CSV et Markdown. Jusqu'à 280x plus rapide sur l'analyse CVE face à nmap, nuclei et OpenVAS.",
-        ar: "ماسح أمني بسطر الأوامر بـ Rust: فحص المنافذ وأنظمة التشغيل ومطابقة CVE وفحوصات TLS، مع تقارير CSV و Markdown. أسرع بحتى 280 ضعفا في تحليل CVE مقارنة بـ nmap و nuclei و OpenVAS."
-      }
-    },
-    {
-      name: "Event Ticketing REST API",
-      shot: "screenshots/event-ticketing.png",
-      grad: "linear-gradient(135deg, #581c87 0%, #3b0764 55%, #0f0a1f 100%)",
-      tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Testcontainers"],
-      repo: "https://github.com/Sami-Regragui-Work/EventPro-API",
-      frontend: null, live: null,
-      problem: {
-        en: "Concurrent buyers can oversell the last seat, and abandoned carts hold seats forever.",
-        fr: "Des acheteurs simultanés peuvent survendre la dernière place, et les paniers abandonnés bloquent les places indéfiniment.",
-        ar: "قد يشتري عدة أشخاص آخر مقعد في الوقت نفسه، والسلات المهجورة تحجز المقاعد إلى الأبد."
-      },
-      desc: {
-        en: "Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.",
-        fr: "API de billetterie avec réservation sous verrou pessimiste, codes promo et paiements idempotents. Les réservations non payées expirent via une tâche planifiée. Test Testcontainers sur la réservation concurrente de la dernière place.",
-        ar: "واجهة REST لبيع التذاكر مع حجز المقاعد بقفل تشاؤمي، وأكواد الخصم، ومدفوعات مُعرّفة بمفتاح لمنع التكرار. الحجوزات غير المدفوعة تنتهي تلقائيا عبر مهمة مجدولة."
-      }
-    },
-    {
-      name: "Clinic Management System",
-      shot: "screenshots/clinic-management.png",
-      grad: "linear-gradient(135deg, #0e7490 0%, #164e63 55%, #082f49 100%)",
-      tags: ["Java EE", "Servlets", "JSP / JSTL", "JPA / Hibernate", "PostgreSQL", "JUnit 5"],
-      repo: "https://github.com/Sami-Regragui-Work/ClinicManagerJEE",
-      frontend: null, live: null,
-      problem: {
-        en: "Appointment booking that respects availability, breaks, leave and lead-time rules.",
-        fr: "Prise de rendez-vous qui respecte les disponibilités, les pauses, les congés et les délais.",
-        ar: "حجز مواعيد يحترم التوفر والاستراحات والإجازات وقواعد المهلة."
-      },
-      desc: {
-        en: "Clinic management system covering patients, doctors, departments, specialties, availabilities, appointments and medical notes. Auto-generated 30-minute time slots with buffers, lunch breaks, leave exclusions and lead-time rules, built with Servlets, JSP/JSTL and JPA/Hibernate.",
-        fr: "Système de gestion de clinique : patients, médecins, départements, disponibilités, rendez-vous et notes médicales. Créneaux de 30 min générés automatiquement, avec tampons, pauses déjeuner, congés et délais, construit avec Servlets, JSP/JSTL et JPA/Hibernate.",
-        ar: "نظام لإدارة العيادة يغطي المرضى والأطباء والتوفر والمواعيد والملاحظات الطبية. فترات زمنية آلية مدتها 30 دقيقة مع هوامش واستراحات واستبعاد الإجازات، مبني بـ Servlets و JSP/JSTL و JPA/Hibernate."
-      }
-    },
-    {
-      name: "User Management REST API",
-      shot: "screenshots/user-management.png",
-      grad: "linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #020617 100%)",
-      tags: ["Spring MVC", "Spring Data JPA", "H2", "BCrypt", "JUnit 5", "MockMvc"],
-      repo: "https://github.com/Sami-Regragui-Work/User-Management-API",
-      frontend: null, live: null,
-      problem: {
-        en: "Admin and user roles kept separate, with passwords never returned by the API.",
-        fr: "Rôles admin et utilisateur bien séparés, avec des mots de passe jamais renvoyés par l'API.",
-        ar: "فصل واضح بين دور المشرف والمستخدم، مع عدم إرجاع كلمات المرور في الواجهة أبدا."
-      },
-      desc: {
-        en: "Native Spring MVC REST API for user management, with admin CRUD endpoints and user endpoints for profile and password changes. Bean Validation, global exception handling and BCrypt hashing, packaged without Spring Boot.",
-        fr: "API REST Spring MVC native pour la gestion des utilisateurs : CRUD admin et endpoints du profil courant. Bean Validation, gestion globale des exceptions et hachage BCrypt, sans Spring Boot.",
-        ar: "واجهة REST بـ Spring MVC لإدارة المستخدمين، مع نقاط CRUD للمشرف ونقاط للمستخدم لإدارة الملف والكلمة. Bean Validation ومعالجة الاستثناءات وتشفير BCrypt، دون Spring Boot."
-      }
     }
   ];
 
   /* ===== All repos, ranked best to worst. kind: 'project' or 'practice' (course work, exercises, tests, duplicates) ===== */
   const RANKED_REPOS = [
+    { name: "EventPro-API", kind: "project" },
+    { name: "User-Management-API", kind: "project" },
+    { name: "ClinicManagerJEE", kind: "project" },
+    { name: "hotel-booking-management", kind: "project" },
+    { name: "hbmc-postgres", kind: "project" },
     { name: "ConvergeThread", kind: "project" },
     { name: "sagc_api", kind: "project" },
-    { name: "WorkSpace-Staff-Manager", kind: "project" },
-    { name: "public-full-dxcan", kind: "project" },
-    { name: "EventPro-API", kind: "project" },
-    { name: "ClinicManagerJEE", kind: "project" },
-    { name: "User-Management-API", kind: "project" },
-    { name: "TifawinSouk-E-Commerce", kind: "project" },
-    { name: "TifawinSouk-v2", kind: "project" },
+    { name: "sagc_vue", kind: "project" },
     { name: "E-Bank", kind: "project" },
-    { name: "hotel-booking-management", kind: "project" },
+    { name: "TifawinSouk-v2", kind: "project" },
+    { name: "TifawinSouk-E-Commerce", kind: "project" },
+    { name: "public-full-dxcan", kind: "project" },
     { name: "talentHub-Collectif", kind: "project" },
     { name: "Unity-Care-Clinic-V3", kind: "project" },
     { name: "easy_colocation", kind: "project" },
     { name: "SAMVC", kind: "project" },
-    { name: "Nexus-E-Sports-Designed", kind: "project" },
-    { name: "sagc_vue", kind: "project" },
-    { name: "cv-html-pdf", kind: "project" },
+    { name: "WorkSpace-Staff-Manager", kind: "project" },
     { name: "CV-Builder-TW-VanillaJs", kind: "project" },
-    { name: "hbmc-postgres", kind: "project" },
+    { name: "cv-html-pdf", kind: "project" },
+    { name: "Nexus-E-Sports-Designed", kind: "project" },
     { name: "skitfold", kind: "project" },
     { name: "Reinforcement", kind: "project" },
     { name: "Unity-Care-Clinic-V2", kind: "practice" },
@@ -1092,7 +994,7 @@
     { name: "test", kind: "practice" },
   ];
 
-  const VISIBLE_REPOS = RANKED_REPOS;
+  const VISIBLE_REPOS = RANKED_REPOS.filter(r => r.kind === "project"); // practice/test repos stay on GitHub, off the portfolio
   const TOTAL_PROJECTS = VISIBLE_REPOS.length;
 
   const EXPERIENCE = [
