@@ -333,8 +333,8 @@
             
             <h3>Event Ticketing REST API</h3>
             <p class="problem"><b>Problem</b>Concurrent buyers can oversell the last seat, and abandoned carts hold seats forever.</p>
-            <p class="muted" style="font-size:var(--fs-small)">Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.</p>
-            <div class="tags" aria-label="Stack"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">PostgreSQL</span><span class="tag">Testcontainers</span></div>
+            <p class="muted" style="font-size:var(--fs-small)">Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat. Secured with JWT authentication and deployed on AWS (EC2 + RDS PostgreSQL), secrets kept in files via Spring configtree.</p>
+            <div class="tags" aria-label="Stack"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">PostgreSQL</span><span class="tag">Testcontainers</span><span class="tag">Spring Security</span><span class="tag">JWT</span><span class="tag">AWS</span></div>
             <div class="links"><a href="https://github.com/Sami-Regragui-Work/EventPro-API" target="_blank" rel="noopener">Source code →</a></div>
           </div>
         </article>
@@ -819,7 +819,7 @@
       name: "Event Ticketing REST API",
       shot: "screenshots/event-ticketing.png",
       grad: "linear-gradient(135deg, #581c87 0%, #3b0764 55%, #0f0a1f 100%)",
-      tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Testcontainers"],
+      tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Testcontainers", "Spring Security", "JWT", "AWS"],
       repo: "https://github.com/Sami-Regragui-Work/EventPro-API",
       frontend: null, live: null,
       problem: {
@@ -828,9 +828,9 @@
         ar: "قد يشتري عدة أشخاص آخر مقعد في الوقت نفسه، والسلات المهجورة تحجز المقاعد إلى الأبد."
       },
       desc: {
-        en: "Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat.",
-        fr: "API de billetterie avec réservation sous verrou pessimiste, codes promo et paiements idempotents. Les réservations non payées expirent via une tâche planifiée. Test Testcontainers sur la réservation concurrente de la dernière place.",
-        ar: "واجهة REST لبيع التذاكر مع حجز المقاعد بقفل تشاؤمي، وأكواد الخصم، ومدفوعات مُعرّفة بمفتاح لمنع التكرار. الحجوزات غير المدفوعة تنتهي تلقائيا عبر مهمة مجدولة."
+        en: "Event ticketing REST API with pessimistic-lock seat reservation, promo codes and idempotent payments. Unpaid reservations expire automatically through a scheduled job. A Testcontainers test checks concurrent booking of the last seat. Secured with JWT authentication and deployed on AWS (EC2 + RDS PostgreSQL), secrets kept in files via Spring configtree.",
+        fr: "API de billetterie avec réservation sous verrou pessimiste, codes promo et paiements idempotents. Les réservations non payées expirent via une tâche planifiée. Test Testcontainers sur la réservation concurrente de la dernière place. Sécurisée par authentification JWT et déployée sur AWS (EC2 + RDS PostgreSQL), secrets conservés en fichiers via Spring configtree.",
+        ar: "واجهة REST لبيع التذاكر مع حجز المقاعد بقفل تشاؤمي، وأكواد الخصم، ومدفوعات مُعرّفة بمفتاح لمنع التكرار. الحجوزات غير المدفوعة تنتهي تلقائيا عبر مهمة مجدولة. مؤمّنة بمصادقة JWT ومنشورة على AWS (EC2 + RDS PostgreSQL)، مع حفظ الأسرار في ملفات عبر Spring configtree."
       }
     },
     {
